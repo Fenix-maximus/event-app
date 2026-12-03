@@ -1,0 +1,1 @@
+- Open the event page in a browser.
